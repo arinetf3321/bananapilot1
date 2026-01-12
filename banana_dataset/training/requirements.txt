@@ -1,0 +1,16 @@
+python==3.8.0
+# Core deep learning framework
+tensorflow==2.13.0
+
+# Image processing (required by Keras for load_img)
+pillow>=10.0.0
+
+# Scientific computing (required by ImageDataGenerator for affine transforms)
+scipy>=1.10.0
+
+# Utilities for packaging and building
+setuptools>=65.0.0
+wheel>=0.40.0
+
+# Optional: Jupyter support if you want notebooks
+jupyter>=1.0.0
